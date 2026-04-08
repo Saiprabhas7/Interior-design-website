@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Meubel House</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"><span id="cursor-label"></span></div>
+<div id="cartOverlay" class="cart-overlay"></div>
+<aside id="cartSidebar">
+  <div class="cart-header"><h3>Your Cart</h3><button id="closeCart" class="cart-close">✕</button></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty"><p>Your cart is empty.</p></div></div>
+  <div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cartTotal">£0</span></div><p class="cart-note">Shipping calculated at checkout</p><a href="#" class="btn-gold">Checkout →</a></div>
+</aside>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Meubel<em>.</em></a>
+  <ul class="nav-center">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="shop.html" class="nav-link">Shop</a></li>
+    <li><a href="index.html#ranges" class="nav-link">Rooms</a></li>
+    <li><a href="blog.html" class="nav-link">Journal</a></li>
+    <li><a href="about.html" class="nav-link active">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn">⌕</button>
+    <button class="nav-icon-btn" id="openCart">🛒<span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<!-- About Hero -->
+<div class="about-hero" style="margin-top:var(--nav-h);">
+  <img src="hero.png" alt="Meubel House — A golden hour interior" style="width:100%;height:100%;object-fit:cover;"/>
+  <div class="about-hero-content">
+    <div>
+      <span class="label" style="color:var(--gold);margin-bottom:0.75rem;display:block;">Our Story</span>
+      <h1 class="split-text">Furniture Made to<br/><em>Last Generations.</em></h1>
+    </div>
+  </div>
+</div>
+
+<!-- About Grid -->
+<div class="about-grid">
+  <div class="about-img-wrap reveal">
+    <img src="insp1.png" alt="Meubel House studio"/>
+  </div>
+  <div class="about-text">
+    <span class="label reveal">Founded 2018 · London</span>
+    <h2 class="reveal">We believe that<br/><em>objects should outlast trends.</em></h2>
+    <p class="reveal">Meubel House began as a single conviction: that the furniture industry had forgotten how to make things properly. Chasing trends, optimising for price, sacrificing material for margin. We started with a simple question — what does "done right" look like?</p>
+    <p class="reveal">The answer turned out to be old-fashioned: honest materials, skilled hands, and a willingness to take time. We work with ateliers across Portugal, Denmark, and Japan — places where craft still matters more than convenience.</p>
+    <p class="reveal">Today we have a collection of 2,400 objects, all made to the same standard as our first piece. Not a single one is designed to be replaced.</p>
+    <a href="shop.html" class="btn-primary reveal" style="margin-top:1rem;width:fit-content;">Explore the Collection</a>
+  </div>
+</div>
+
+<!-- Values -->
+<div class="values-grid">
+  <div class="value-card reveal">
+    <div class="value-icon">🌿</div>
+    <h3>Sustainable by Design</h3>
+    <p>We source materials responsibly — FSC-certified timber, OEKO-TEX certified fabrics, recycled brass. Sustainability is not an afterthought; it is the beginning of every design brief.</p>
+  </div>
+  <div class="value-card reveal">
+    <div class="value-icon">✦</div>
+    <h3>Handcrafted Always</h3>
+    <p>Every piece in our collection is made by hand in a certified workshop. Industry machines produce consistency. Human hands produce character. We choose character.</p>
+  </div>
+  <div class="value-card reveal">
+    <div class="value-icon">∞</div>
+    <h3>Lifetime Guarantee</h3>
+    <p>If anything we make fails due to a manufacturing defect — ever — we will repair or replace it. No questions. This is not a policy; it is confidence in what we make.</p>
+  </div>
+</div>
+
+<!-- Stats section -->
+<div style="background:var(--charcoal);display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:4rem 5rem;">
+  <div style="color:var(--cream);">
+    <div style="font-family:var(--font-serif);font-size:3rem;font-weight:300;color:var(--gold);">2,400</div>
+    <div style="font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--silver);margin-top:0.25rem;">Products</div>
+  </div>
+  <div style="color:var(--cream);">
+    <div style="font-family:var(--font-serif);font-size:3rem;font-weight:300;color:var(--gold);">48</div>
+    <div style="font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--silver);margin-top:0.25rem;">Partner Ateliers</div>
+  </div>
+  <div style="color:var(--cream);">
+    <div style="font-family:var(--font-serif);font-size:3rem;font-weight:300;color:var(--gold);">12k+</div>
+    <div style="font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--silver);margin-top:0.25rem;">Homes Furnished</div>
+  </div>
+  <div style="color:var(--cream);">
+    <div style="font-family:var(--font-serif);font-size:3rem;font-weight:300;color:var(--gold);">0</div>
+    <div style="font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--silver);margin-top:0.25rem;">Pieces Discontinued</div>
+  </div>
+</div>
+
+<footer style="background:var(--charcoal);color:var(--cream);padding:3rem 5rem;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(200,200,192,0.1);">
+  <div style="font-family:var(--font-serif);font-size:1.4rem;">Meubel<em style="font-style:normal;color:var(--gold);">.</em></div>
+  <p style="font-size:0.75rem;color:var(--silver-dark);">© 2026 Meubel House. All rights reserved.</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

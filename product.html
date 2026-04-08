@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aria Accent Chair — Meubel House</title>
+  <meta name="description" content="Aria Accent Chair. Natural linen upholstery, solid oak legs. Handcrafted in Portugal. Free UK delivery."/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .page-badge {
+      display:inline-flex;align-items:center;gap:0.5rem;
+      padding:0.35rem 0.875rem;
+      background:var(--gold-pale);
+      border:1px solid var(--gold-light);
+      border-radius:20px;
+      font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);
+    }
+    .trust-row {
+      display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:0.5rem;
+    }
+    .trust-item {
+      display:flex;align-items:center;gap:0.4rem;
+      font-size:0.72rem;color:var(--charcoal-mid);
+    }
+    .trust-icon { color:var(--gold); }
+    .related-section { padding:5rem; background:var(--cotton); }
+    .related-section h2 { font-family:var(--font-serif);font-size:2rem;margin-bottom:2.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- Page Preloader -->
+<div id="page-preloader">
+  <div class="pre-logo">Meubel<em>.</em></div>
+</div>
+<div id="cursor"><span id="cursor-label"></span></div>
+<div id="cartOverlay" class="cart-overlay"></div>
+<aside id="cartSidebar">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart" class="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty"><p>Your cart is empty.</p></div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cartTotal">£0</span></div>
+    <p class="cart-note">Shipping & taxes calculated at checkout</p>
+    <a href="#" class="btn-gold">Proceed to Checkout →</a>
+  </div>
+</aside>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Meubel<em>.</em></a>
+  <div class="gooey-nav-container" id="gooeyNavWrap">
+    <ul class="gooey-nav" id="gooeyNav">
+      <div class="gooey-nav-indicator" id="gooeyIndicator"></div>
+      <li data-index="0"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="active" data-index="1"><a href="shop.html" class="nav-link active">Shop</a></li>
+      <li data-index="2"><a href="index.html#ranges" class="nav-link">Rooms</a></li>
+      <li data-index="3"><a href="blog.html" class="nav-link">Journal</a></li>
+      <li data-index="4"><a href="about.html" class="nav-link">About</a></li>
+      <li data-index="5"><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+  <div class="nav-actions">
+    <button class="nav-icon-btn">⌕</button>
+    <button class="nav-icon-btn" id="openCart">🛒<span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<!-- Product Page Layout -->
+<main class="product-page">
+
+  <!-- ═══ GALLERY ═══ -->
+  <div class="product-gallery">
+    <div class="gallery-thumbs">
+      <div class="gallery-thumb active"><img src="prod_chair.png" alt="Aria Chair front view"/></div>
+      <div class="gallery-thumb"><img src="cat_living.png" alt="Aria Chair in room setting"/></div>
+      <div class="gallery-thumb"><img src="insp1.png" alt="Aria Chair detail"/></div>
+      <div class="gallery-thumb"><img src="cat_dining.png" alt="Aria Chair from above"/></div>
+    </div>
+    <div class="gallery-main">
+      <img src="prod_chair.png" alt="Aria Accent Chair — main view"/>
+      <div class="gallery-zoom-hint">Hover to zoom</div>
+      <span class="product-3d-badge" style="opacity:1;bottom:1rem;left:1rem;z-index:5;">⟳ 3D View</span>
+    </div>
+  </div>
+
+  <!-- ═══ DETAILS ═══ -->
+  <div class="product-details">
+
+    <div class="product-breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="shop.html">Shop</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="shop.html">Chairs</a>
+      <span class="breadcrumb-sep">/</span>
+      <span>Aria Accent Chair</span>
+    </div>
+
+    <div>
+      <span class="page-badge">✦ Handcrafted in Portugal</span>
+      <h1 class="product-page-name" style="margin-top:1rem;">Aria Accent Chair</h1>
+    </div>
+
+    <div>
+      <div class="product-page-price">
+        £1,290 <span class="price-note">incl. VAT</span>
+      </div>
+      <div class="product-rating" style="margin-top:0.5rem;">
+        <span class="stars">★★★★★</span>
+        <span class="rating-count">4.9 (48 reviews)</span>
+      </div>
+    </div>
+
+    <div class="product-divider"></div>
+
+    <p class="product-desc">
+      The Aria is a study in restraint. Its gently curved silhouette — upholstered in natural, undyed linen — sits on four tapered, solid oak legs. Designed to be the most comfortable seat in any room, yet never ask for attention.
+      <br/><br/>
+      Handcrafted by a family workshop in northern Portugal, each chair is a singular object — slight variations in grain and weave are a mark of authenticity, not imperfection.
+    </p>
+
+    <div class="product-divider"></div>
+
+    <div class="product-options">
+      <div>
+        <span class="option-label">Fabric — Natural Linen</span>
+        <div class="color-swatches">
+          <div class="swatch active" style="background:#E8E0D0;" title="Natural Linen"></div>
+          <div class="swatch" style="background:#C4B8A8;" title="Stone"></div>
+          <div class="swatch" style="background:#3A3835;" title="Charcoal"></div>
+          <div class="swatch" style="background:#8B7355;" title="Walnut Bouclé"></div>
+          <div class="swatch" style="background:#A8B8A4;" title="Sage"></div>
+        </div>
+      </div>
+      <div>
+        <span class="option-label">Frame Finish</span>
+        <div class="material-opts">
+          <div class="material-opt active">Natural Oak</div>
+          <div class="material-opt">Smoked Oak</div>
+          <div class="material-opt">Walnut</div>
+          <div class="material-opt">Painted White</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-add-row">
+      <div class="qty-selector">
+        <button class="qty-btn qty-minus">−</button>
+        <input class="qty-num" type="number" value="1" min="1" max="10" readonly/>
+        <button class="qty-btn qty-plus">+</button>
+      </div>
+      <button class="truck-button" id="truckOrderBtn"
+        data-name="Aria Accent Chair"
+        data-category="Accent Chairs"
+        data-price="£1,290"
+        data-image="prod_chair.png">
+        <span class="default">Add to Cart</span>
+        <span class="success">
+          Order Placed
+          <svg viewBox="0 0 12 10">
+            <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+          </svg>
+        </span>
+        <div class="truck">
+          <div class="wheel"></div>
+          <div class="wheel"></div>
+          <div class="back"></div>
+          <div class="front"></div>
+          <div class="box"></div>
+        </div>
+      </button>
+    </div>
+
+    <div class="trust-row">
+      <div class="trust-item"><span class="trust-icon">🚚</span> Free UK delivery</div>
+      <div class="trust-item"><span class="trust-icon">↩</span> 14-day returns</div>
+      <div class="trust-item"><span class="trust-icon">✦</span> Lifetime guarantee</div>
+      <div class="trust-item"><span class="trust-icon">🌿</span> Sustainably made</div>
+    </div>
+
+    <div class="product-divider"></div>
+
+    <!-- Tabs -->
+    <div class="product-details-tabs">
+      <button class="tab-btn active" data-tab="tab-desc">Description</button>
+      <button class="tab-btn" data-tab="tab-specs">Specifications</button>
+      <button class="tab-btn" data-tab="tab-care">Care</button>
+      <button class="tab-btn" data-tab="tab-delivery">Delivery</button>
+    </div>
+
+    <div id="tab-desc" class="tab-panel">
+      The Aria chair emerged from a simple brief: create the perfect reading chair. Soft enough to sink into, structured enough to support. The linen cover develops a beautiful patina over time — we encourage you to use it daily.
+    </div>
+    <div id="tab-specs" class="tab-panel hidden">
+      <table class="specs-table">
+        <tr><td>Dimensions</td><td>W 68cm × D 72cm × H 82cm</td></tr>
+        <tr><td>Seat Height</td><td>44cm</td></tr>
+        <tr><td>Weight</td><td>7.2 kg</td></tr>
+        <tr><td>Upholstery</td><td>100% Natural Linen (OEKO-TEX certified)</td></tr>
+        <tr><td>Frame</td><td>Solid European Oak</td></tr>
+        <tr><td>Assembly</td><td>Legs attach — 5 minutes, no tools needed</td></tr>
+        <tr><td>Origin</td><td>Handcrafted in Portugal</td></tr>
+        <tr><td>Designer</td><td>Studio Franca, Lisbon</td></tr>
+      </table>
+    </div>
+    <div id="tab-care" class="tab-panel hidden">
+      <p>Spot clean with a damp cloth. Professional cleaning recommended annually. Avoid direct sunlight to prevent fabric fading. The linen will soften beautifully with use — this is intentional.</p>
+    </div>
+    <div id="tab-delivery" class="tab-panel hidden">
+      <p>Free white-glove delivery to mainland UK within 2–3 weeks. Your chair arrives assembled, placed, and unwrapped by our installation team. International delivery available — contact us for a quote.</p>
+    </div>
+
+  </div>
+</main>
+
+<!-- Related Products -->
+<section class="related-section">
+  <h2>You Might Also Love</h2>
+  <div class="products-grid" style="padding:0;grid-template-columns:repeat(4,1fr);">
+
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img class="product-img-primary" src="prod_sofa.png" alt="Lune Sofa"/>
+        <img class="product-img-secondary" src="cat_living.png" alt="Lune in setting"/>
+        <button class="product-wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add" data-name="Lune Modular Sofa" data-category="Sofas" data-price="£4,850" data-image="prod_sofa.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Sofas</span>
+        <h3 class="product-name"><a href="product.html">Lune Modular Sofa</a></h3>
+        <div class="product-pricing"><span class="price-current">£4,850</span></div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img class="product-img-primary" src="prod_table.png" alt="Calco Table"/>
+        <img class="product-img-secondary" src="cat_living.png" alt="Table in setting"/>
+        <button class="product-wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add" data-name="Calco Marble Table" data-category="Tables" data-price="£890" data-image="prod_table.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Tables</span>
+        <h3 class="product-name"><a href="product.html">Calco Marble Table</a></h3>
+        <div class="product-pricing"><span class="price-current">£890</span></div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img class="product-img-primary" src="prod_lamp.png" alt="Soleil Lamp"/>
+        <img class="product-img-secondary" src="cat_living.png" alt="Lamp in setting"/>
+        <button class="product-wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add" data-name="Soleil Floor Lamp" data-category="Lighting" data-price="£680" data-image="prod_lamp.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Lighting</span>
+        <h3 class="product-name"><a href="product.html">Soleil Floor Lamp</a></h3>
+        <div class="product-pricing"><span class="price-current">£680</span></div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img class="product-img-primary" src="prod_plant.png" alt="Ficus Plant"/>
+        <img class="product-img-secondary" src="insp1.png" alt="Plant in setting"/>
+        <button class="product-wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add" data-name="Ficus Lyrata in Pot" data-category="Plants" data-price="£145" data-image="prod_plant.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Plants</span>
+        <h3 class="product-name"><a href="product.html">Ficus Lyrata in Pot</a></h3>
+        <div class="product-pricing"><span class="price-current">£145</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer style="background:var(--charcoal);color:var(--cream);padding:3rem 5rem;display:flex;align-items:center;justify-content:space-between;">
+  <div class="footer-logo" style="font-family:var(--font-serif);font-size:1.4rem;">Meubel<em style="font-style:normal;color:var(--gold);">.</em></div>
+  <p style="font-size:0.75rem;color:var(--silver-dark);">© 2026 Meubel House. All rights reserved.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

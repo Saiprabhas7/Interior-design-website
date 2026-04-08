@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Meubel House</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"><span id="cursor-label"></span></div>
+<div id="cartOverlay" class="cart-overlay"></div>
+<aside id="cartSidebar">
+  <div class="cart-header"><h3>Your Cart</h3><button id="closeCart" class="cart-close">✕</button></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty"><p>Your cart is empty.</p></div></div>
+  <div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cartTotal">£0</span></div><p class="cart-note">Shipping calculated at checkout</p><a href="#" class="btn-gold">Checkout →</a></div>
+</aside>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Meubel<em>.</em></a>
+  <ul class="nav-center">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="shop.html" class="nav-link">Shop</a></li>
+    <li><a href="index.html#ranges" class="nav-link">Rooms</a></li>
+    <li><a href="blog.html" class="nav-link">Journal</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn">⌕</button>
+    <button class="nav-icon-btn" id="openCart">🛒<span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-media">
+    <img src="bg_contact.png" alt="Contact Background"/>
+  </div>
+  <div class="page-hero-content">
+    <span class="label">Get in Touch</span>
+    <h1 class="split-text">Contact</h1>
+  </div>
+</div>
+
+<div class="contact-layout">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <span class="label" style="display:block;margin-bottom:1rem;">Let's Talk</span>
+      <h2>We'd love to<br/><em>hear from you.</em></h2>
+      <p>Whether you're furnishing a single room or an entire home, we're here to help. Our design consultants are available Monday–Friday, 9am–6pm GMT.</p>
+
+      <div class="contact-detail">
+        <div class="contact-item">
+          <span class="contact-item-icon">📧</span>
+          <div>
+            <h4>Email Us</h4>
+            <p>hello@meubelhouse.com</p>
+            <p style="font-size:0.75rem;color:var(--charcoal-soft);margin-top:0.2rem;">Response within 24 hours</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">📞</span>
+          <div>
+            <h4>Call Us</h4>
+            <p>+44 20 7123 4567</p>
+            <p style="font-size:0.75rem;color:var(--charcoal-soft);margin-top:0.2rem;">Mon–Fri · 9am–6pm GMT</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">📍</span>
+          <div>
+            <h4>Showroom</h4>
+            <p>14 Chiltern Street<br/>Marylebone, London W1U 7QA</p>
+            <p style="font-size:0.75rem;color:var(--charcoal-soft);margin-top:0.2rem;">By appointment only</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">✦</span>
+          <div>
+            <h4>Trade Enquiries</h4>
+            <p>trade@meubelhouse.com</p>
+            <p style="font-size:0.75rem;color:var(--charcoal-soft);margin-top:0.2rem;">For architects & interior designers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-wrap">
+      <h3>Send a Message</h3>
+      <form id="contactForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="firstName">First Name</label>
+            <input id="firstName" class="form-input" type="text" placeholder="Your first name" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lastName">Last Name</label>
+            <input id="lastName" class="form-input" type="text" placeholder="Your last name" required/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input id="email" class="form-input" type="email" placeholder="hello@example.com" required/>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="enquiry">Enquiry Type</label>
+          <select id="enquiry" class="form-input" style="appearance:none;cursor:none;">
+            <option>General Question</option>
+            <option>Order Support</option>
+            <option>Trade Enquiry</option>
+            <option>Design Consultation</option>
+            <option>Press & Partnerships</option>
+          </select>
+        </div>
+
+        <div class="form-group form-row-full">
+          <label class="form-label" for="message">Message</label>
+          <textarea id="message" class="form-textarea" rows="6" placeholder="Tell us about your project or question…" required></textarea>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem;">
+          <input type="checkbox" id="consent" style="accent-color:var(--gold);width:14px;height:14px;cursor:none;"/>
+          <label for="consent" style="font-size:0.75rem;color:var(--charcoal-mid);cursor:none;">
+            I agree to the <a href="#" style="color:var(--gold);">Privacy Policy</a> and consent to being contacted.
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:1rem 2rem;">
+          Send Message →
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+<!-- Map placeholder -->
+<div style="height:320px;background:var(--cotton-dark);position:relative;overflow:hidden;">
+  <img src="insp2.png" alt="Our London Showroom" style="width:100%;height:100%;object-fit:cover;opacity:0.35;"/>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0.5rem;">
+    <div style="width:12px;height:12px;border-radius:50%;background:var(--gold);"></div>
+    <p style="font-family:var(--font-serif);font-size:1.1rem;color:var(--charcoal);">14 Chiltern Street, Marylebone</p>
+    <a href="#" style="font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);">Get Directions →</a>
+  </div>
+</div>
+
+<footer style="background:var(--charcoal);color:var(--cream);padding:3rem 5rem;display:flex;align-items:center;justify-content:space-between;">
+  <div style="font-family:var(--font-serif);font-size:1.4rem;">Meubel<em style="font-style:normal;color:var(--gold);">.</em></div>
+  <p style="font-size:0.75rem;color:var(--silver-dark);">© 2026 Meubel House. All rights reserved.</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

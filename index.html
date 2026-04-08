@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meubel House — Premium Interior Design &amp; Furniture</title>
+  <meta name="description" content="Discover curated luxury furniture and interior design pieces. Shop our collection of premium chairs, sofas, lighting and decor."/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Page Preloader (beautiful 3D entrance reveal) -->
+<div id="page-preloader">
+  <div class="pre-room-wrap">
+    <img src="preloader_room.png" alt="" class="pre-room-img"/>
+  </div>
+  <div class="pre-overlay">
+    <div class="pre-logo-wrap">
+      <span class="pre-logo">Meubel<em>.</em></span>
+      <span class="pre-tagline">Where Luxury Meets Living</span>
+    </div>
+    <div class="pre-progress"><div class="pre-progress-bar"></div></div>
+  </div>
+</div>
+
+<!-- Search Overlay -->
+<div id="searchOverlay" class="search-overlay">
+  <div class="search-box">
+    <input type="text" id="searchInput" class="search-input" placeholder="Search furniture, rooms, styles…" autocomplete="off"/>
+    <button class="search-close" id="searchClose">✕</button>
+  </div>
+  <div id="searchResults" class="search-results"></div>
+</div>
+
+<!-- Wishlist Toast -->
+<div id="wishlistToast" class="wishlist-toast"></div>
+
+<!-- Cart Overlay -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- Cart Sidebar -->
+<aside id="cartSidebar">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart" class="cart-close">✕</button>
+  </div>
+  <div class="cart-tabs">
+    <button class="cart-tab active" data-tab="cart-tab">Cart</button>
+    <button class="cart-tab" data-tab="orders-tab">Orders</button>
+  </div>
+  <div id="cart-tab" class="cart-tab-panel">
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <p>Your cart is empty.</p>
+        <a href="shop.html" class="btn-primary" style="margin:0 auto;width:fit-content;">Shop Now</a>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span class="total-price" id="cartTotal">£0</span>
+      </div>
+      <p class="cart-note">Shipping &amp; taxes calculated at checkout</p>
+      <button class="btn-gold" id="checkoutBtn">Proceed to Checkout →</button>
+    </div>
+  </div>
+  <div id="orders-tab" class="cart-tab-panel" style="display:none;">
+    <div class="orders-list" id="ordersList"></div>
+  </div>
+</aside>
+
+<!-- Checkout Modal -->
+<div id="checkoutModal" class="checkout-modal-overlay">
+  <div class="checkout-modal">
+    <button class="checkout-modal-close" id="checkoutModalClose">✕</button>
+    <h2>Checkout</h2>
+    <p class="checkout-sub">This is a demo store. No real payment is processed.</p>
+    <div class="checkout-summary" id="checkoutSummary"></div>
+    <button class="btn-gold" id="placeOrderBtn" style="margin-top:1.5rem;">Place Order</button>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Meubel<em>.</em></a>
+  <ul class="nav-center">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="shop.html" class="nav-link">Shop</a></li>
+    <li><a href="#ranges" class="nav-link" id="roomsLink">Rooms</a></li>
+    <li><a href="blog.html" class="nav-link">Journal</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn" id="openSearch" aria-label="Search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg>
+    </button>
+    <button class="nav-icon-btn" id="openCart" aria-label="Cart">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="home-hero" id="hero">
+  <div class="hero-media">
+    <img src="hero.png" alt="Golden hour luxury living room interior"/>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal">New Collection — Spring 2026</p>
+    <h1 class="hero-headline reveal">
+      Where Luxury<br/><em>Meets Living.</em>
+    </h1>
+    <div class="hero-cta reveal">
+      <a href="shop.html" class="btn-primary">Explore Collection</a>
+      <a href="#ranges" class="btn-ghost">Browse by Room ↓</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-track"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════ STATS BAR ═══════════ -->
+<div class="stats-bar">
+  <div class="stat">2,400<span>Products</span></div>
+  <span class="stat-sep">·</span>
+  <div class="stat">48<span>Designers</span></div>
+  <span class="stat-sep">·</span>
+  <div class="stat">Free<span>UK Delivery</span></div>
+  <span class="stat-sep">·</span>
+  <div class="stat">14-Day<span>Returns</span></div>
+  <span class="stat-sep">·</span>
+  <div class="stat">Lifetime<span>Craftsmanship</span></div>
+</div>
+
+<!-- ═══════════ BROWSE BY RANGE ═══════════ -->
+<section class="ranges" id="ranges">
+  <div class="page-hero" style="border-radius:var(--radius-lg); overflow:hidden; min-height:240px; height:30vh; margin-top:0; padding:2.5rem 3rem; margin-bottom:3rem; border:none;">
+    <div class="page-hero-media">
+      <img src="bg_rooms.png" alt="Rooms Collection Background"/>
+    </div>
+    <div class="page-hero-content" style="width:100%; display:flex; align-items:flex-end; justify-content:space-between;">
+      <div class="section-intro" style="margin-bottom:0">
+        <span class="label">Curated For You</span>
+        <h2 class="split-text" style="font-family:var(--font-display);font-size:clamp(2.5rem, 4vw, 3.5rem);font-weight:400;margin-top:0.5rem;color:var(--charcoal);">Browse by Room</h2>
+      </div>
+      <a href="shop.html" class="btn-ghost" style="flex-shrink:0; background:rgba(250,248,243,0.85); backdrop-filter:blur(8px); border-color:transparent;">View All Rooms →</a>
+    </div>
+  </div>
+  <div class="ranges-grid">
+
+    <div class="range-card">
+      <div class="range-card-img">
+        <img src="cat_dining.png" alt="Dining Room Collection"/>
+      </div>
+      <div class="range-info">
+        <p>124 pieces</p>
+        <h3>Dining</h3>
+      </div>
+    </div>
+
+    <div class="range-card">
+      <div class="range-card-img">
+        <img src="cat_living.png" alt="Living Room Collection"/>
+      </div>
+      <div class="range-info">
+        <p>218 pieces</p>
+        <h3>Living</h3>
+      </div>
+    </div>
+
+    <div class="range-card">
+      <div class="range-card-img">
+        <img src="cat_bedroom.png" alt="Bedroom Collection"/>
+      </div>
+      <div class="range-info">
+        <p>96 pieces</p>
+        <h3>Bedroom</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════ PRODUCTS GRID ═══════════ -->
+<section class="products-section" id="products">
+  <div class="section-intro-flex">
+    <div class="section-intro" style="margin-bottom:0">
+      <span class="label reveal">Our Collection</span>
+      <h2 class="reveal">Featured Products</h2>
+    </div>
+    <a href="shop.html" class="btn-ghost reveal" style="flex-shrink:0">View All →</a>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- Aria Chair -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_chair.png" alt="Aria Accent Chair"/>
+        <button class="product-wishlist" data-name="Aria Accent Chair" aria-label="Add to wishlist">♡</button>
+        <span class="product-badge new">New</span>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Aria Accent Chair"
+            data-category="Accent Chairs"
+            data-price="£1,290"
+            data-image="prod_chair.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Accent Chairs</span>
+        <h3 class="product-name"><a href="product.html">Aria Accent Chair</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£1,290</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lune Sofa -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_sofa.png" alt="Lune Modular Sofa"/>
+        <button class="product-wishlist" data-name="Lune Modular Sofa" aria-label="Add to wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Lune Modular Sofa"
+            data-category="Sofas"
+            data-price="£4,850"
+            data-image="prod_sofa.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Sofas</span>
+        <h3 class="product-name"><a href="product.html">Lune Modular Sofa</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£4,850</span>
+          <span class="price-original">£5,500</span>
+          <span class="price-save">Save 12%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Soleil Floor Lamp -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_lamp.png" alt="Soleil Floor Lamp"/>
+        <button class="product-wishlist" data-name="Soleil Floor Lamp" aria-label="Add to wishlist">♡</button>
+        <span class="product-badge new">New</span>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Soleil Floor Lamp"
+            data-category="Lighting"
+            data-price="£680"
+            data-image="prod_lamp.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Lighting</span>
+        <h3 class="product-name"><a href="product.html">Soleil Floor Lamp</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£680</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calco Side Table -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_table.png" alt="Calco Marble Table"/>
+        <button class="product-wishlist" data-name="Calco Marble Table" aria-label="Add to wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Calco Marble Table"
+            data-category="Tables"
+            data-price="£890"
+            data-image="prod_table.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Tables</span>
+        <h3 class="product-name"><a href="product.html">Calco Marble Table</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£890</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ficus Plant -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_plant.png" alt="Ficus Lyrata Indoor Plant"/>
+        <button class="product-wishlist" data-name="Ficus Lyrata in Pot" aria-label="Add to wishlist">♡</button>
+        <span class="product-badge sale">Sale</span>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Ficus Lyrata in Pot"
+            data-category="Plants"
+            data-price="£145"
+            data-image="prod_plant.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Plants</span>
+        <h3 class="product-name"><a href="product.html">Ficus Lyrata in Pot</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£145</span>
+          <span class="price-original">£195</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ossian Dining Chair -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_chair.png" alt="Ossian Dining Chair"/>
+        <button class="product-wishlist" data-name="Ossian Dining Chair" aria-label="Add to wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Ossian Dining Chair"
+            data-category="Dining Chairs"
+            data-price="£780"
+            data-image="prod_chair.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Dining Chairs</span>
+        <h3 class="product-name"><a href="product.html">Ossian Dining Chair</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£780</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Petra Sofa -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_sofa.png" alt="Petra 2-Seat Sofa"/>
+        <button class="product-wishlist" data-name="Petra 2-Seat Sofa" aria-label="Add to wishlist">♡</button>
+        <span class="product-badge new">New</span>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Petra 2-Seat Sofa"
+            data-category="Sofas"
+            data-price="£3,200"
+            data-image="prod_sofa.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Sofas</span>
+        <h3 class="product-name"><a href="product.html">Petra 2-Seat Sofa</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£3,200</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Demi Table Lamp -->
+    <div class="product-card reveal">
+      <div class="product-img-wrap">
+        <img class="product-img-main" src="prod_lamp.png" alt="Demi Table Lamp"/>
+        <button class="product-wishlist" data-name="Demi Table Lamp" aria-label="Add to wishlist">♡</button>
+        <div class="product-overlay">
+          <button class="quick-add"
+            data-name="Demi Table Lamp"
+            data-category="Lighting"
+            data-price="£320"
+            data-image="prod_lamp.png">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Lighting</span>
+        <h3 class="product-name"><a href="product.html">Demi Table Lamp</a></h3>
+        <div class="product-pricing">
+          <span class="price-current">£320</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════ FEATURE QUOTE ═══════════ -->
+<section class="feature-quote">
+  <blockquote class="reveal">
+    "Good design is making something intelligible and memorable.<br/>
+    <em>Great design is making something memorable and meaningful.</em>"
+  </blockquote>
+  <cite class="reveal">— Dieter Rams · Design Philosophy</cite>
+</section>
+
+<!-- ═══════════ INSPIRATIONS ═══════════ -->
+<section class="inspirations" id="inspirations">
+  <div class="section-intro-flex">
+    <div class="section-intro" style="margin-bottom:0">
+      <span class="label reveal">Beautiful Rooms</span>
+      <h2 class="reveal">Inspirations Gallery</h2>
+    </div>
+    <a href="blog.html" class="btn-ghost reveal" style="flex-shrink:0">Read the Journal →</a>
+  </div>
+
+  <div class="masonry-grid">
+
+    <div class="masonry-item tall reveal">
+      <img src="insp1.png" alt="Japandi serenity — warm textures and natural materials"/>
+      <div class="masonry-caption">
+        <h4>Japandi Serenity</h4>
+        <span>Warm textures · Natural materials</span>
+      </div>
+    </div>
+
+    <div class="masonry-item short reveal">
+      <img src="cat_dining.png" alt="The art of the dining room"/>
+      <div class="masonry-caption">
+        <h4>The Art of Dining</h4>
+        <span>Marble · Oak · Pendant light</span>
+      </div>
+    </div>
+
+    <div class="masonry-item tall reveal">
+      <img src="hero.png" alt="Golden hour living room editorial"/>
+      <div class="masonry-caption">
+        <h4>Golden Hour</h4>
+        <span>The Aria + Calco collection</span>
+      </div>
+    </div>
+
+    <div class="masonry-item short reveal">
+      <img src="cat_living.png" alt="A modern living room with the Lune sofa"/>
+      <div class="masonry-caption">
+        <h4>Modern Living</h4>
+        <span>Lune Sofa · Soleil Lamp</span>
+      </div>
+    </div>
+
+    <div class="masonry-item tall reveal">
+      <img src="insp2.png" alt="Open-plan kitchen and dining space"/>
+      <div class="masonry-caption">
+        <h4>Open Kitchen</h4>
+        <span>Marble island · Brass details</span>
+      </div>
+    </div>
+
+    <div class="masonry-item short reveal">
+      <img src="cat_bedroom.png" alt="A serene, minimal bedroom setup"/>
+      <div class="masonry-caption">
+        <h4>Serene Bedroom</h4>
+        <span>Linen · Natural light</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════ SOCIAL / SHARE ═══════════ -->
+<section class="social-section">
+  <div class="social-intro">
+    <h2 class="reveal">Share Your Setup</h2>
+    <p class="reveal">Tag us on Instagram for a chance to be featured.</p>
+    <span class="social-tag reveal">@meubelhouse</span>
+  </div>
+  <div class="social-grid">
+    <div class="social-item reveal"><img src="insp1.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="cat_living.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="prod_chair.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="insp2.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="cat_dining.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="prod_sofa.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="cat_bedroom.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="prod_lamp.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="prod_table.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="hero.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="prod_plant.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+    <div class="social-item reveal"><img src="insp1.png" alt=""/><div class="social-item-overlay"><span class="social-item-icon">♡</span></div></div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">Meubel<em>.</em></div>
+      <p>A curated collection of premium furniture and interior objects. Founded in London, designed for the world.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social-btn">✦</a>
+        <a href="#" class="footer-social-btn">in</a>
+        <a href="#" class="footer-social-btn">𝕏</a>
+        <a href="#" class="footer-social-btn">📷</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html">All Products</a></li>
+        <li><a href="shop.html?room=dining">Dining</a></li>
+        <li><a href="shop.html?room=living">Living</a></li>
+        <li><a href="shop.html?room=bedroom">Bedroom</a></li>
+        <li><a href="shop.html?cat=lighting">Lighting</a></li>
+        <li><a href="shop.html">Accessories</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="blog.html">Journal</a></li>
+        <li><a href="#">Designers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Trade Enquiries</a></li>
+        <li><a href="#">Care Guide</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Meubel House Ltd. All rights reserved.</p>
+    <p>Privacy Policy · Terms · Cookies</p>
+  </div>
+</footer>
+
+<script src="main.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Journal — Meubel House</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"><span id="cursor-label"></span></div>
+<div id="cartOverlay" class="cart-overlay"></div>
+<aside id="cartSidebar">
+  <div class="cart-header"><h3>Your Cart</h3><button id="closeCart" class="cart-close">✕</button></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty"><p>Your cart is empty.</p></div></div>
+  <div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cartTotal">£0</span></div><p class="cart-note">Shipping calculated at checkout</p><a href="#" class="btn-gold">Checkout →</a></div>
+</aside>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Meubel<em>.</em></a>
+  <ul class="nav-center">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="shop.html" class="nav-link">Shop</a></li>
+    <li><a href="index.html#ranges" class="nav-link">Rooms</a></li>
+    <li><a href="blog.html" class="nav-link active">Journal</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn">⌕</button>
+    <button class="nav-icon-btn" id="openCart">🛒<span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-media">
+    <img src="bg_journal_new.png" alt="Journal Background"/>
+  </div>
+  <div class="page-hero-content">
+    <span class="label">Stories & Ideas</span>
+    <h1 class="split-text">The Journal</h1>
+  </div>
+</div>
+
+<div class="blog-grid">
+
+  <!-- Hero Article -->
+  <div class="blog-hero-card reveal">
+    <div class="blog-hero-img"><img src="insp1.png" alt="Japandi — The Art of Conscious Living"/></div>
+    <div class="blog-hero-content">
+      <span class="blog-tag">Design Philosophy</span>
+      <h2 class="blog-title" style="font-size:1.8rem;margin-bottom:1rem;">Japandi — The Art of<br/><em>Conscious Living</em></h2>
+      <p class="blog-excerpt">What happens when Japanese wabi-sabi meets Scandinavian hygge? The result is Japandi — a design aesthetic that strips everything back to what truly matters: craft, comfort, and silence.</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1.5rem;">
+        <span class="blog-meta">April 2026 · 8 min read</span>
+        <a href="#" class="read-more">Read Article →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Card 1 -->
+  <div class="blog-card reveal">
+    <div class="blog-card-img"><img src="insp2.png" alt="The perfect kitchen"/></div>
+    <div class="blog-card-content">
+      <span class="blog-tag">Interiors</span>
+      <h3 class="blog-title">How to Design a Kitchen That Feels Alive</h3>
+      <p class="blog-excerpt">The kitchen is the most honest room in a house. Here, we share five principles for making it beautiful without trying too hard.</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1rem;">
+        <span class="blog-meta">March 2026 · 6 min</span>
+        <a href="#" class="read-more">Read →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Card 2 -->
+  <div class="blog-card reveal">
+    <div class="blog-card-img"><img src="cat_bedroom.png" alt="Bedroom sanctuary"/></div>
+    <div class="blog-card-content">
+      <span class="blog-tag">Bedroom</span>
+      <h3 class="blog-title">Your Bedroom as a Sanctuary: A Linen-First Approach</h3>
+      <p class="blog-excerpt">Sleep quality is design quality. How the materials you surround yourself with at night determine the quality of your mornings.</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1rem;">
+        <span class="blog-meta">March 2026 · 5 min</span>
+        <a href="#" class="read-more">Read →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Card 3 -->
+  <div class="blog-card reveal">
+    <div class="blog-card-img"><img src="cat_dining.png" alt="Art of dining"/></div>
+    <div class="blog-card-content">
+      <span class="blog-tag">Living</span>
+      <h3 class="blog-title">The Table as the Centre of Everything</h3>
+      <p class="blog-excerpt">A dining table is not furniture — it is a stage. The families, the meals, the arguments, the laughter. We asked five designers about their relationship with their dining table.</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1rem;">
+        <span class="blog-meta">February 2026 · 7 min</span>
+        <a href="#" class="read-more">Read →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Card 4 -->
+  <div class="blog-card reveal">
+    <div class="blog-card-img"><img src="hero.png" alt="Golden hour light"/></div>
+    <div class="blog-card-content">
+      <span class="blog-tag">Light</span>
+      <h3 class="blog-title">Golden Hour: Designing With Natural Light</h3>
+      <p class="blog-excerpt">No lamp, however expensive, competes with late afternoon sunlight. A guide to planning rooms around the sun's daily journey.</p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1rem;">
+        <span class="blog-meta">February 2026 · 4 min</span>
+        <a href="#" class="read-more">Read →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer style="background:var(--charcoal);color:var(--cream);padding:3rem 5rem;display:flex;align-items:center;justify-content:space-between;">
+  <div style="font-family:var(--font-serif);font-size:1.4rem;">Meubel<em style="font-style:normal;color:var(--gold);">.</em></div>
+  <p style="font-size:0.75rem;color:var(--silver-dark);">© 2026 Meubel House. All rights reserved.</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
